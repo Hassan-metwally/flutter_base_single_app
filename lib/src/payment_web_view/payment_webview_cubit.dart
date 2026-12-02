@@ -1,7 +1,7 @@
 import 'package:dio/dio.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../../../../core/core.dart';
+import '../../core/core.dart';
 
 typedef PaymanentWebViewState = Async<bool>;
 

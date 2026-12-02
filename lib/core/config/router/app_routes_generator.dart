@@ -18,7 +18,7 @@ import '../../../src/common/presentation/menu/static_page/static_page.dart';
 import '../../../src/google_maps/presentation/maps_main_page.dart';
 import '../../../src/notifications/presentation/notifications_page.dart';
 import '../../../src/wallet/presentation/_client_wallet/client_wallet_page.dart';
-import '../../../src/wallet/presentation/payment_web_view/payment_webview_page.dart';
+import '../../../src/payment_web_view/payment_webview_page.dart';
 import '../../core.dart';
 import '../../di/di.dart';
 import 'app_routes.dart';

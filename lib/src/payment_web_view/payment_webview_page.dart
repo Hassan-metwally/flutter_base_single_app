@@ -2,10 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_inappwebview/flutter_inappwebview.dart';
 
-import '../../../../core/core.dart';
-import '../../../../material/app_fail_widget.dart';
-import '../../../../material/app_loading_widget.dart';
-import '../../../../material/spin_kit_loading_widget.dart';
+import '../../core/core.dart';
+import '../../material/app_fail_widget.dart';
+import '../../material/app_loading_widget.dart';
+import '../../material/spin_kit_loading_widget.dart';
 import 'payment_webview_cubit.dart';
 
 String get _kSuccessInvoiceUrl => "paymob/callback";
