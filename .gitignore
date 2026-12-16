@@ -45,8 +45,8 @@ app.*.map.json
 /android/app/release
 
 
-# Mason
-# bricks/feature/hooks/build/
-# bricks/feature/hooks/pubspec.lock
-# .mason/
-# mason-lock.json
+Mason
+bricks/feature/hooks/build/
+bricks/feature/hooks/pubspec.lock
+.mason/
+mason-lock.json
