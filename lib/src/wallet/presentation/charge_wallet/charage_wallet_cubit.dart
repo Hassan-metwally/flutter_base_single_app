@@ -2,8 +2,8 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:injectable/injectable.dart';
 
 import '../../../../core/core.dart';
-import '../../../common/domain/entity/invoice_entity.dart';
-import '../../domain/use_case/charage_wallet_use_case.dart';
+import '../../../common/domain/entities/invoice_entity.dart';
+import '../../domain/usecase/charage_wallet_use_case.dart';
 
 // typedef CharageWalletState = Async<Unit>;
 typedef CharageWalletState = Async<InvoiceEntity>;

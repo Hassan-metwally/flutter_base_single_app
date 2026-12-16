@@ -3,8 +3,8 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../core/core.dart';
 import '../../../../../core/di/di.dart';
-import '../../../domain/entity/menu/static_page_type_enum.dart';
-import '../../../domain/use_cases/menu/get_static_data_use_case.dart';
+import '../../../domain/entities/menu/static_page_type_enum.dart';
+import '../../../domain/usecases/menu/get_static_data_use_case.dart';
 
 class StaticPageCubit extends Cubit<Async<String>> {
   StaticPageCubit({required this.type}) : super(const Async.initial()) {

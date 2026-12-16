@@ -12,7 +12,7 @@ import '../../../src/authentication/presentation/register/register_page.dart';
 import '../../../src/authentication/presentation/login/login_cubit.dart';
 import '../../../src/authentication/presentation/login/login_page.dart';
 import '../../../src/authentication/presentation/otp/otp_page.dart';
-import '../../../src/common/domain/entity/menu/static_page_type_enum.dart';
+import '../../../src/common/domain/entities/menu/static_page_type_enum.dart';
 import '../../../src/common/presentation/menu/contact_us/contact_us_page.dart';
 import '../../../src/common/presentation/menu/static_page/static_page.dart';
 import '../../../src/google_maps/presentation/maps_main_page.dart';

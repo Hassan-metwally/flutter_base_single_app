@@ -3,12 +3,12 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:injectable/injectable.dart';
 
 import '../../../../core/core.dart';
-import '../../../common/domain/entity/common_entity.dart';
+import '../../../common/domain/entities/common_entity.dart';
 import '../../domain/entities/balance_entity.dart';
 import '../../domain/entities/transaction_entity.dart';
-import '../../domain/use_case/get_balance_use_case.dart';
-import '../../domain/use_case/get_wallet_history_use_case.dart';
-import '../../domain/use_case/withdraw_balance_use_case.dart';
+import '../../domain/usecase/get_balance_use_case.dart';
+import '../../domain/usecase/get_wallet_history_use_case.dart';
+import '../../domain/usecase/withdraw_balance_use_case.dart';
 
 part "client_wallet_state.dart";
 

@@ -2,7 +2,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../core/core.dart';
 import '../../../../core/di/di.dart';
-import '../../domain/use_case/delete_account_use_case.dart';
+import '../../domain/usecases/delete_account_use_case.dart';
 
 class DeleteAccountCubit extends Cubit<Async<void>> {
   DeleteAccountCubit() : super(const Async.initial());

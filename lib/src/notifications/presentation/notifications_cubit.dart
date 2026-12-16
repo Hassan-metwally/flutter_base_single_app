@@ -6,10 +6,10 @@ import 'package:injectable/injectable.dart';
 
 import '../../../core/core.dart';
 import '../domain/entities/norification_entity.dart';
-import '../domain/use_cases/get_notifications_use_case.dart';
-import '../domain/use_cases/get_unreaded_notifications_count_usecase.dart';
-import '../domain/use_cases/mark_all_notifications_as_read_use_case.dart';
-import '../domain/use_cases/read_notification_usecase.dart';
+import '../domain/usecases/get_notifications_use_case.dart';
+import '../domain/usecases/get_unreaded_notifications_count_usecase.dart';
+import '../domain/usecases/mark_all_notifications_as_read_use_case.dart';
+import '../domain/usecases/read_notification_usecase.dart';
 
 part 'notifications_state.dart';
 

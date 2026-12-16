@@ -8,7 +8,7 @@ import '../../../../../material/buttons/app_button.dart';
 import '../../../../../material/inputs/validator_field/validator_field.dart';
 import '../../../../../material/overlay/show_modal_bottom_sheet.dart';
 import '../../../../../material/spin_kit_loading_widget.dart';
-import '../../../domain/entity/menu/static_page_type_enum.dart';
+import '../../../domain/entities/menu/static_page_type_enum.dart';
 import 'static_page_cubit.dart';
 
 class StaticPageSheet extends StatefulWidget {

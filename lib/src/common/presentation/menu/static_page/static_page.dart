@@ -5,7 +5,7 @@ import 'package:flutter_html/flutter_html.dart';
 import '../../../../../core/core.dart';
 import '../../../../../material/app_fail_widget.dart';
 import '../../../../../material/spin_kit_loading_widget.dart';
-import '../../../domain/entity/menu/static_page_type_enum.dart';
+import '../../../domain/entities/menu/static_page_type_enum.dart';
 import 'static_page_cubit.dart';
 
 class StaticPage extends StatelessWidget {

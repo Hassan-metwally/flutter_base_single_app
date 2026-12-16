@@ -2,7 +2,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../core/core.dart';
 import '../../core/di/di.dart';
-import '../../src/common/domain/use_cases/language/change_langauge_use_case.dart';
+import '../../src/common/domain/usecases/language/change_langauge_use_case.dart';
 
 typedef ChangeLanguageState = Async<AppLanguageEnum>;
 

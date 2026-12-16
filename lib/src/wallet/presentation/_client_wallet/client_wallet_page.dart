@@ -13,7 +13,7 @@ import '../../../../material/media/svg_icon.dart';
 import '../../../../material/overlay/show_modal_bottom_sheet.dart';
 import '../../../../material/shimmer/shimmer_effect_widget.dart';
 import '../../../../material/toast/app_toast.dart';
-import '../../../common/domain/entity/common_entity.dart';
+import '../../../common/domain/entities/common_entity.dart';
 import '../../../common/presentation/drop_downs/banks/banks_drop_down.dart';
 import '../../domain/entities/balance_entity.dart';
 import '../../domain/entities/transaction_entity.dart';

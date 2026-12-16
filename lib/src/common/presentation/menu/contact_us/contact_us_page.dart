@@ -13,8 +13,8 @@ import '../../../../../material/inputs/validator_field/validator_field.dart';
 import '../../../../../material/media/svg_icon.dart';
 import '../../../../../material/spin_kit_loading_widget.dart';
 import '../../../../../material/toast/app_toast.dart';
-import '../../../domain/entity/menu/contact_us_entity.dart';
-import '../../../domain/use_cases/menu/send_contact_us_message_use_case.dart';
+import '../../../domain/entities/menu/contact_us_entity.dart';
+import '../../../domain/usecases/menu/send_contact_us_message_use_case.dart';
 import '../../drop_downs/drop_downs/drop_down.dart';
 import 'contact_us_cubit.dart';
 

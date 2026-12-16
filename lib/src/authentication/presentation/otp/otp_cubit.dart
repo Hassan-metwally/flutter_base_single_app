@@ -4,8 +4,8 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../core/core.dart';
 import '../../../../core/di/di.dart';
-import '../../domain/use_case/resend_otp_use_case.dart';
-import '../../domain/use_case/verify_otp_use_case.dart';
+import '../../domain/usecases/resend_otp_use_case.dart';
+import '../../domain/usecases/verify_otp_use_case.dart';
 
 part 'otp_state.dart';
 

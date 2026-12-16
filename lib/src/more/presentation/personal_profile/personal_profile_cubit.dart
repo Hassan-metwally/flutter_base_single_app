@@ -3,9 +3,9 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:injectable/injectable.dart';
 
 import '../../../../core/core.dart';
-import '../../../common/domain/entity/users/client_entity.dart';
-import '../../domain/use_cases/get_profile_use_case.dart';
-import '../../domain/use_cases/update_profile_use_case.dart';
+import '../../../common/domain/entities/users/client_entity.dart';
+import '../../domain/usecases/get_profile_use_case.dart';
+import '../../domain/usecases/update_profile_use_case.dart';
 
 part 'personal_profile_state.dart';
 

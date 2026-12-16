@@ -1,4 +1,4 @@
-import '../../domain/entity/common_entity.dart';
+import '../../domain/entities/common_entity.dart';
 
 class ApiCommonModel {
   final int? id;

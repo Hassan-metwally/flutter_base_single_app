@@ -1,4 +1,4 @@
-import '../../domain/entity/payment_entity.dart';
+import '../../domain/entities/payment_entity.dart';
 import '../../domain/enums/payment_methods_enum.dart';
 
 class ApiPaymentModel {

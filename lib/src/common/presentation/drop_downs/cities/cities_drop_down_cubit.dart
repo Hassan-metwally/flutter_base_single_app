@@ -1,7 +1,7 @@
 import '../../../../../../core/core.dart';
 import '../../../../../../core/di/di.dart';
-import '../../../domain/entity/city_entity.dart';
-import '../../../domain/use_cases/get_cities_usecase.dart';
+import '../../../domain/entities/city_entity.dart';
+import '../../../domain/usecases/get_cities_usecase.dart';
 import '../drop_downs/drop_down_cubit.dart';
 
 class CitiesDropDownCubit extends DropDownCubit<CityEntity> {

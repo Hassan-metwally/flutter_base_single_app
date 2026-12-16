@@ -12,10 +12,10 @@ import '../../../../material/inputs/validator_field/validator_field.dart';
 import '../../../../material/spin_kit_loading_widget.dart';
 import '../../../../material/toast/app_toast.dart';
 import '../../../authentication/presentation/update_phone/update_phone_page.dart';
-import '../../../common/domain/entity/users/client_entity.dart';
+import '../../../common/domain/entities/users/client_entity.dart';
 import '../../../main_page/models/main_page_tabs_enum.dart';
 import '../../../main_page/observer/main_page_observer.dart';
-import '../../domain/use_cases/update_profile_use_case.dart';
+import '../../domain/usecases/update_profile_use_case.dart';
 import 'personal_profile_cubit.dart';
 
 class PersonalProfilePage extends StatelessWidget {

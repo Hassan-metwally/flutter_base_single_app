@@ -4,9 +4,9 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../core/core.dart';
 import '../../../../../core/di/di.dart';
-import '../../../domain/entity/menu/contact_us_entity.dart';
-import '../../../domain/use_cases/menu/get_contact_us_data_use_case.dart';
-import '../../../domain/use_cases/menu/send_contact_us_message_use_case.dart';
+import '../../../domain/entities/menu/contact_us_entity.dart';
+import '../../../domain/usecases/menu/get_contact_us_data_use_case.dart';
+import '../../../domain/usecases/menu/send_contact_us_message_use_case.dart';
 
 part 'contact_us_state.dart';
 

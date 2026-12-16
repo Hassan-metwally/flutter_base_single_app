@@ -12,7 +12,7 @@ import '../../../../material/media/svg_icon.dart';
 import '../../../../material/widgets/animated_slide_opacity_widget.dart';
 import '../../../authentication/presentation/delete_account/delete_account_bottom_sheet.dart';
 import '../../../authentication/presentation/logout/logout_bottom_sheet.dart';
-import '../../../common/domain/entity/menu/static_page_type_enum.dart';
+import '../../../common/domain/entities/menu/static_page_type_enum.dart';
 import 'more_cubit.dart';
 
 part 'widgets/user_card.dart';

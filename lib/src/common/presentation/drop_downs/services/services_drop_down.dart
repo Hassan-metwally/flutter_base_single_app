@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../../../../../core/core.dart';
 import '../../../../../material/inputs/validator_field/validator_field.dart';
-import '../../../domain/entity/common_entity.dart';
+import '../../../domain/entities/common_entity.dart';
 import '../drop_downs/drop_down.dart';
 import 'services_drop_down_cubit.dart';
 

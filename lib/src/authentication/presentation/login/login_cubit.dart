@@ -3,7 +3,7 @@ import 'package:bloc/bloc.dart';
 import '../../../../core/core.dart';
 import '../../../../core/di/di.dart';
 import '../../domain/entities/user_entity.dart';
-import '../../domain/use_case/login_use_case.dart';
+import '../../domain/usecases/login_use_case.dart';
 
 typedef LoginState = Async<UserEntity>;
 

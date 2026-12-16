@@ -9,8 +9,8 @@ import '../../../../material/inputs/intel_phone/phone_field.dart';
 import '../../../../material/media/svg_icon.dart';
 import '../../../../material/toast/app_toast.dart';
 import '../../domain/entities/user_entity.dart';
-import '../../domain/use_case/login_use_case.dart';
-import '../../domain/use_case/verify_otp_use_case.dart';
+import '../../domain/usecases/login_use_case.dart';
+import '../../domain/usecases/verify_otp_use_case.dart';
 import '../otp/otp_page.dart';
 import 'login_cubit.dart';
 

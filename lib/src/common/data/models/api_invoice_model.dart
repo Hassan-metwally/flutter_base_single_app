@@ -1,4 +1,4 @@
-import '../../domain/entity/invoice_entity.dart';
+import '../../domain/entities/invoice_entity.dart';
 
 class ApiInvoiceModel {
   final String? invoiceUrl;

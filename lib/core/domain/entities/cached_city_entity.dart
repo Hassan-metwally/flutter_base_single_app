@@ -1,7 +1,7 @@
 import 'package:equatable/equatable.dart';
 import 'package:google_maps_flutter/google_maps_flutter.dart';
 
-import '../../../src/common/domain/entity/city_entity.dart';
+import '../../../src/common/domain/entities/city_entity.dart';
 
 class CachedCityEntity extends Equatable {
   final int id;

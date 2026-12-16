@@ -1,4 +1,4 @@
-import '../../domain/entity/rating_entity.dart';
+import '../../domain/entities/rating_entity.dart';
 
 class ApiRatingModel {
   final double? rate;

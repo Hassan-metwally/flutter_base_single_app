@@ -1,6 +1,6 @@
 import '../../../../../core/core.dart';
 import '../../../../authentication/data/models/api_user_model.dart';
-import '../../../domain/entity/users/client_entity.dart';
+import '../../../domain/entities/users/client_entity.dart';
 
 class ApiClientModel extends ApiUserModel {
   final bool? isActive;

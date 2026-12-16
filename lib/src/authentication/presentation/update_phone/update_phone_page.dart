@@ -8,8 +8,8 @@ import '../../../../material/inputs/intel_phone/phone_field.dart';
 import '../../../../material/media/svg_icon.dart';
 import '../../../../material/overlay/show_modal_bottom_sheet.dart';
 import '../../../../material/toast/app_toast.dart';
-import '../../domain/use_case/can_update_phone_use_case.dart';
-import '../../domain/use_case/verify_otp_use_case.dart';
+import '../../domain/usecases/can_update_phone_use_case.dart';
+import '../../domain/usecases/verify_otp_use_case.dart';
 import '../otp/otp_page.dart';
 import 'update_phone_cubit.dart';
 

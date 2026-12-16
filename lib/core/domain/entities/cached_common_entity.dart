@@ -1,6 +1,6 @@
 import 'package:equatable/equatable.dart';
 
-import '../../../src/common/domain/entity/common_entity.dart';
+import '../../../src/common/domain/entities/common_entity.dart';
 
 class CachedCommonEntity extends Equatable {
   final int id;

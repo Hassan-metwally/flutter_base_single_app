@@ -7,7 +7,7 @@ import '../../../../material/buttons/app_button.dart';
 import '../../../../material/overlay/show_modal_bottom_sheet.dart';
 import '../../../../material/spin_kit_loading_widget.dart';
 import '../../../../material/toast/app_toast.dart';
-import '../../domain/use_case/verify_otp_use_case.dart';
+import '../../domain/usecases/verify_otp_use_case.dart';
 import 'otp_cubit.dart';
 import 'widgets/otp_pin_fields_widget.dart';
 

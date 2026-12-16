@@ -1,6 +1,6 @@
 import 'package:equatable/equatable.dart';
 
-import '../../../common/domain/entity/city_entity.dart';
+import '../../../common/domain/entities/city_entity.dart';
 
 class LocationEntity extends Equatable {
   final int id;

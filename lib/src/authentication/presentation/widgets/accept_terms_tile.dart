@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 
 import '../../../../core/core.dart';
 import '../../../../material/inputs/validator_field/validator_field.dart';
-import '../../../common/domain/entity/menu/static_page_type_enum.dart';
+import '../../../common/domain/entities/menu/static_page_type_enum.dart';
 import '../../../common/presentation/menu/static_page/static_page_sheet.dart';
 
 class AcceptTermsAndConditionsWidget extends StatelessWidget {

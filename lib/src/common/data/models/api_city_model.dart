@@ -1,6 +1,6 @@
 import 'package:google_maps_flutter/google_maps_flutter.dart';
 
-import '../../domain/entity/city_entity.dart';
+import '../../domain/entities/city_entity.dart';
 import 'api_common_model.dart';
 
 class ApiCityModel extends ApiCommonModel {

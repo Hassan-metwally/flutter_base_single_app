@@ -2,7 +2,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../core/core.dart';
 import '../../../../core/di/di.dart';
-import '../../domain/use_case/can_update_phone_use_case.dart';
+import '../../domain/usecases/can_update_phone_use_case.dart';
 
 class UpdatePhoneCubit extends Cubit<Async<void>> {
   UpdatePhoneCubit() : super(const Async.initial());
