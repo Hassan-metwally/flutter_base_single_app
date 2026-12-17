@@ -46,7 +46,7 @@ app.*.map.json
 
 
 # Mason
-# bricks/feature/hooks/build/
-# bricks/feature/hooks/pubspec.lock
-# .mason/
-# mason-lock.json
+bricks/feature/hooks/build/
+bricks/feature/hooks/pubspec.lock
+.mason/
+mason-lock.json
