@@ -93,6 +93,7 @@ dependencies:
   chewie: ^1.13.0
   iconsax: ^0.0.8
   animated_flip_counter: ^0.3.4
+  flutter_animate: ^4.5.2
 
 dev_dependencies:
   flutter_test:

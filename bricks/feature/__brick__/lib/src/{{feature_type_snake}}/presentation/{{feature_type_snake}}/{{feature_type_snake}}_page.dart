@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:liquid_pull_to_refresh/liquid_pull_to_refresh.dart';
 import 'package:rxdart/rxdart.dart';
+import 'package:flutter_animate/flutter_animate.dart';
 
 import '../../../../../../core/core.dart';
 import '../../../../../../core/di/di.dart';
@@ -143,7 +144,7 @@ class _{{feature_type_pascal}}BodyState extends State<_{{feature_type_pascal}}Bo
                             controller: _scrollController,
                             {{/active_get_is_paginated}}
                             physics: const AlwaysScrollableScrollPhysics(),
-                            itemBuilder: (context, index) => _{{entity_name.pascalCase()}}Card(entity: data[index]),
+                            itemBuilder: (context, index) => _{{entity_name.pascalCase()}}Card(entity: data[index]).animate(delay:(index < 8 ? index * 80 : 0).ms).fadeIn().slideY(begin: 0.2),
                             itemCount: data.length,
                             padding: EdgeInsets.zero,
                             separatorBuilder: (context, index) => const SizedBox(height: 8),
